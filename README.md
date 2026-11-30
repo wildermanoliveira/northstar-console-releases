@@ -1,1 +1,1 @@
-# northstar-console-releases
+Releases assinadas da Northstar Console.
